@@ -27,7 +27,7 @@
     ],
     "okapiInterfaces": {
       "calendar": "5.0",
-      "service-points": "3.0",
+      "service-point-storage": "1.0",
       "users": "16.0"
     },
     "permissionSets": [
@@ -57,7 +57,7 @@
           "settings.calendar.enabled",
           "calendar.view",
           "configuration.entries.collection.get",
-          "inventory-storage.service-points.collection.get",
+          "service-point-storage.service-points.collection.get",
           "users.item.get"
         ],
         "visible": true

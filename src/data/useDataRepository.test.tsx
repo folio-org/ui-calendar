@@ -34,7 +34,7 @@ function mockApi() {
   mockedUseOkapiKy.mockImplementation(() => {
     const kyBase = jest.fn() as unknown as KyInstance;
     kyBase.get = (url) => {
-      if ((url as string).startsWith('service-points')) {
+      if ((url as string).startsWith('service-point-storage/service-points')) {
         return {
           json: () => Promise.resolve(getServicePointsMock()),
         } as unknown as ResponsePromise;

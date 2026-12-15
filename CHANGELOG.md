@@ -1,6 +1,8 @@
 # Change history for ui-calendar
 
 ## IN PROGRESS
+* Use mod-locations endpoints, interfaces and permissions for service points/locations. Refs MODLOC-1.
+>>>>>>> 75709fc (MODLOC-1: use mod-locations endpoints and permissions)
 
 ## [13.0.1](https://github.com/folio-org/ui-calendar/tree/v13.0.1) (2026-06-03) Trillium
 
