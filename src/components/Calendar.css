@@ -4,7 +4,7 @@
     10vh
   ); /* no more than 1/10 of the total view height */
 
-  --border-color: #999;
+  --border-color: var(--color-border);
 
   /* take up at least 40% of the screen */
   width: max(100%, 40vw);
@@ -23,7 +23,7 @@
   border: 1px solid var(--border-color);
 
   & > div {
-    background-color: #fff;
+    background-color: var(--bg);
   }
 }
 
@@ -38,7 +38,7 @@
   padding: 2px 4px;
 
   &.adjacentMonth {
-    background-color: #eee;
+    background-color: var(--bg-hover);
   }
 
   /* show day label in the top right */
