@@ -108,19 +108,17 @@
   "scripts": {
     "start": "stripes serve",
     "lint": "eslint .",
-    "test": "jest",
+    "test": "stripes-jest",
     "coverage": "jest --coverage",
     "build-mod-descriptor": "stripes mod descriptor --full --strict | jq '.[]' > module-descriptor.json ",
     "formatjs-compile": "stripes translate compile"
   },
   "devDependencies": {
     "@folio/eslint-config-stripes": "^8.0.0",
+    "@folio/jest-config-stripes": "folio-org/jest-config-stripes#STRIPES-1064",
     "@folio/stripes": "^10.0.0",
     "@folio/stripes-cli": "^4.0.0",
     "@formatjs/cli": "^6.6.0",
-    "@testing-library/jest-dom": "^6.1.3",
-    "@testing-library/react": "^14.0.0",
-    "@testing-library/user-event": "^14.5.1",
     "@types/jest": "^29.5.5",
     "@types/react": "^18.2.0",
     "@typescript-eslint/eslint-plugin": "^6.7.2",
@@ -128,9 +126,6 @@
     "eslint": "^8.49.0",
     "eslint-import-resolver-webpack": "^0.13.2",
     "identity-obj-proxy": "^3.0.0",
-    "jest": "^29.7.0",
-    "jest-environment-jsdom": "^29.7.0",
-    "jest-junit": "^16.0.0",
     "prettier": "^3.0.3",
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
@@ -164,6 +159,7 @@
     "react-router-dom": "^5.2.0"
   },
   "resolutions": {
-    "@types/react": "^18.3.14"
+    "@types/react": "^18.3.14",
+    "@folio/stripes-components": "folio-org/stripes-components#STCOM-1587"
   }
 }

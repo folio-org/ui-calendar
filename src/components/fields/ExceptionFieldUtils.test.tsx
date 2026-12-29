@@ -1,5 +1,5 @@
-import { fireEvent, render, screen } from '@testing-library/react';
-import userEvents from '@testing-library/user-event';
+import { fireEvent, render, screen } from '@folio/jest-config-stripes/testing-library/react';
+import userEvents from '@folio/jest-config-stripes/testing-library/user-event';
 import React from 'react';
 import expectRender from '../../test/util/expectRender';
 import withIntlConfiguration from '../../test/util/withIntlConfiguration';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen } from '@folio/jest-config-stripes/testing-library/react';
 import * as Calendars from '../../test/data/Calendars';
 import withIntlConfiguration from '../../test/util/withIntlConfiguration';
 import CreateCalendarForm from './CalendarForm';

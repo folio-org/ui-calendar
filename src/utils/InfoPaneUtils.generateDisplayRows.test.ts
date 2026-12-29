@@ -1,4 +1,4 @@
-import { cleanup, render } from '@testing-library/react';
+import { cleanup, render } from '@folio/jest-config-stripes/testing-library/react';
 import { ReactNode } from 'react';
 import { IntlShape } from 'react-intl';
 import * as Calendars from '../test/data/Calendars';

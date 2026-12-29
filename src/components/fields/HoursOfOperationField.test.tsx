@@ -1,5 +1,5 @@
-import { render, screen, waitFor } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+import { render, screen, waitFor } from '@folio/jest-config-stripes/testing-library/react';
+import userEvent from '@folio/jest-config-stripes/testing-library/user-event';
 import React from 'react';
 import * as Weekdays from '../../test/data/Weekdays';
 import withIntlConfiguration from '../../test/util/withIntlConfiguration';

@@ -2,6 +2,8 @@
 
 ## IN PROGRESS
 
+* Migrate tests from `ts-jest` to `@folio/jest-config-stripes` (`stripes-jest`). Refs UICAL-303.
+
 ## [13.0.1](https://github.com/folio-org/ui-calendar/tree/v13.0.1) (2026-06-03) Trillium
 
 * Supply correct namespace and strict types where absent. Refs UICAL-XXX.
