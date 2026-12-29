@@ -8,8 +8,8 @@ import {
   render,
   screen,
   waitFor,
-} from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+} from '@folio/jest-config-stripes/testing-library/react';
+import userEvent from '@folio/jest-config-stripes/testing-library/user-event';
 import ky, { ResponsePromise } from 'ky';
 import { KyInstance } from 'ky/distribution/types/ky';
 import React, { ReactNode } from 'react';

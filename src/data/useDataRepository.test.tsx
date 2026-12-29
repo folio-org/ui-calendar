@@ -1,5 +1,5 @@
 import { useOkapiKy } from '@folio/stripes/core';
-import { render, waitFor } from '@testing-library/react';
+import { render, waitFor } from '@folio/jest-config-stripes/testing-library/react';
 import ky, { ResponsePromise } from 'ky';
 import { KyInstance } from 'ky/distribution/types/ky';
 import React, { MutableRefObject, createRef } from 'react';

@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen } from '@folio/jest-config-stripes/testing-library/react';
 import { useIntl } from 'react-intl';
 import useDataRepository from '../data/useDataRepository';
 import withIntlConfiguration from '../test/util/withIntlConfiguration';

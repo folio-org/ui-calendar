@@ -1,5 +1,5 @@
 import React from 'react';
-import { render, screen } from '@testing-library/react';
+import { render, screen } from '@folio/jest-config-stripes/testing-library/react';
 import withIntlConfiguration from '../../test/util/withIntlConfiguration';
 import { SERVICE_POINT_1 } from '../../test/data/ServicePoints';
 import MonthlyCalendarView from './MonthlyCalendarView';

@@ -1,5 +1,5 @@
-import { render, screen } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+import { render, screen } from '@folio/jest-config-stripes/testing-library/react';
+import userEvent from '@folio/jest-config-stripes/testing-library/user-event';
 // import { useStripes } from '@folio/stripes/core';
 import useDataRepository from '../data/useDataRepository';
 import withHistoryConfiguration from '../test/util/withHistoryConfiguration';

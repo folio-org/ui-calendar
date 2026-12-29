@@ -1,24 +1,29 @@
-const { join } = require('path');
+import path from 'node:path';
+import { createRequire } from 'node:module';
+import jcs from '@folio/jest-config-stripes';
+const { config, axe } = jcs;
 
-/** @type {import('ts-jest/dist/types').JestConfigWithTsJest} */
-module.exports = {
-  testEnvironment: 'jsdom',
+const require = createRequire(import.meta.url);
 
-  preset: 'ts-jest',
-  transform: {
-    '^.+\\.(t|j)sx?$': ['ts-jest', { tsconfig: 'src/tsconfig.json' }],
+export default {
+  ...config,
+
+  setupFiles: [
+    ...config.setupFiles,
+    path.join(import.meta.dirname, './src/test/setupTests.ts'),
+  ],
+  setupFilesAfterEnv: [
+    ...config.setupFilesAfterEnv,
+    path.join(import.meta.dirname, './src/test/jest.setup.ts'),
+  ],
+
+  moduleNameMapper: {
+    ...config.moduleNameMapper,
+
+    // Force module uuid to resolve with the CJS entry point, because Jest does not support package.json.exports. See https://github.com/uuidjs/uuid/issues/451
+    uuid: require.resolve('uuid'),
   },
-  transformIgnorePatterns: ['node_modules/(?!@folio|ky)'],
 
-  moduleFileExtensions: ['js', 'jsx', 'ts', 'tsx', 'json'],
-
-  testMatch: ['**/src/**/?(*.)test.{js,jsx,ts,tsx}'],
-  testPathIgnorePatterns: ['/node_modules/'],
-
-  reporters: ['default', 'jest-junit'],
-
-  coverageReporters: ['lcov', 'text'],
-  coverageDirectory: './artifacts/coverage-jest/',
   collectCoverageFrom: [
     'src/**/*.{ts,tsx}',
     '!src/**/*.d.ts',
@@ -26,16 +31,6 @@ module.exports = {
     '!src/test/**',
     '!**/node_modules/**',
   ],
-
-  setupFiles: [join(__dirname, './src/test/setupTests.ts')],
-  setupFilesAfterEnv: [join(__dirname, './src/test/jest.setup.ts')],
-
-  moduleNameMapper: {
-    '^.+\\.(css|svg)$': 'identity-obj-proxy',
-
-    // Force module uuid to resolve with the CJS entry point, because Jest does not support package.json.exports. See https://github.com/uuidjs/uuid/issues/451
-    uuid: require.resolve('uuid'),
-  },
 
   slowTestThreshold: 10,
 };

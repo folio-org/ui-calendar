@@ -1,6 +1,6 @@
 import React from 'react';
-import { render, screen, waitFor } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+import { render, screen, waitFor } from '@folio/jest-config-stripes/testing-library/react';
+import userEvent from '@folio/jest-config-stripes/testing-library/user-event';
 import * as Calendars from '../test/data/Calendars';
 import withIntlConfiguration from '../test/util/withIntlConfiguration';
 import PurgeModal, { AgeCriteria, AssignmentCriteria } from './PurgeModal';

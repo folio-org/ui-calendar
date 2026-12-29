@@ -1,7 +1,7 @@
 import type { IntlShape } from 'react-intl';
 import React from 'react';
-import { render, screen } from '@testing-library/react';
-import userEvent from '@testing-library/user-event';
+import { render, screen } from '@folio/jest-config-stripes/testing-library/react';
+import userEvent from '@folio/jest-config-stripes/testing-library/user-event';
 import Calendar, { getWeekdayLabels } from './Calendar';
 import { getLocaleWeekdays } from '../utils/WeekdayUtils';
 import expectRender from '../test/util/expectRender';
